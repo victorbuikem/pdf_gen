@@ -1,0 +1,16 @@
+{
+  "name": "pdf_gen",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "generate-pdf": "bun run index.ts"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.2.14",
+    "pdfkit": "^0.17.2",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.4",
+    "satori": "^0.19.2"
+  }
+}
